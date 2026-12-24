@@ -1,0 +1,30 @@
+{
+  "name": "hackfusion-grievance-redressal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HackFusion 4.0 agent-assisted grievance redressal prototype",
+  "scripts": {
+    "dev": "concurrently -k \"npm:server\" \"npm:client\"",
+    "server": "node backend/server.js",
+    "client": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "import:data": "node backend/import-csv.js",
+    "test": "node --test backend/*.test.js",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "pg": "^8.23.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.7"
+  }
+}
